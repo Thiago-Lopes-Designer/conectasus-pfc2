@@ -1,0 +1,27 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> conectasus@1.0.0 test
+> node --env-file-if-exists=.env --test
+
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+▶ Integração HTTP com MySQL real
+  ✔ Migração preserva contas e consultas existentes (46.277953ms)
+  ✔ Saúde da aplicação e acesso anônimo bloqueado (29.470175ms)
+  ✔ Cadastro fictício, unicidade e credencial inválida (308.506765ms)
+  ✔ Sessões e separação dos papéis (74.182433ms)
+  ✔ Catálogo futuro, reserva inválida e disputa pela mesma vaga (70.965714ms)
+  ✔ Isolamento, cancelamento, histórico e reabertura da vaga (37.658128ms)
+  ✔ Status administrativos e acompanhamento pelo paciente (31.077341ms)
+  ✔ Horário passado, restrição de cancelamento e logout (21.062671ms)
+  ✔ Novos campos são validados e persistidos (106.33758ms)
+✔ Integração HTTP com MySQL real (1154.117437ms)
+ℹ Banco sob teste: MySQL 8.0.36
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1545.889631

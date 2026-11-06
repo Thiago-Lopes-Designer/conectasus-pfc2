@@ -1,0 +1,19 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> conectasus@1.0.0 test:browser
+> node --env-file-if-exists=.env scripts/browser-check.js
+
+.env not found. Continuing without it.
+Chromium 131.0.6778.204
+Página inicial, 390 px — axe: 0 violações detectadas, sem rolagem horizontal
+Página inicial, 1440 px — axe: 0 violações detectadas, sem rolagem horizontal
+Login do paciente — axe: 0 violações detectadas, sem rolagem horizontal
+Painel do paciente, 390 px — axe: 0 violações detectadas, sem rolagem horizontal
+Menu do paciente, 390 px — axe: 0 violações detectadas, sem rolagem horizontal
+Histórico vazio, 390 px — axe: 0 violações detectadas, sem rolagem horizontal
+Seleção de unidade, 390 px — axe: 0 violações detectadas, sem rolagem horizontal
+Revisão de agendamento, 390 px — axe: 0 violações detectadas, sem rolagem horizontal
+Login do profissional — axe: 0 violações detectadas, sem rolagem horizontal
+Painel administrativo, 1280 px — axe: 0 violações detectadas, sem rolagem horizontal
+Minhas consultas após cancelamento, 390 px — axe: 0 violações detectadas, sem rolagem horizontal
+Fluxo completo paciente → administrador → paciente aprovado. Nenhum erro JavaScript na página.

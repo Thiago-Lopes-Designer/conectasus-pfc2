@@ -1,0 +1,18 @@
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.ttf) format("truetype")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/poppins-500.ttf) format("truetype")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/poppins-600.ttf) format("truetype")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.ttf) format("truetype")}
+/* Shared brand and public home: retained from the previous delivery. */
+.brand-logo{width:114px;height:auto;display:block}
+.btn{border-radius:24px;font-weight:600;font-size:14px}
+.public-hero{background:#fff url('/figma/bg-1%201.png') center/cover no-repeat;border:0}
+.public-hero .hero-grid{min-height:485px;grid-template-columns:1.1fr .9fr}
+.public-hero h1{font-size:clamp(32px,4.5vw,56px);max-width:560px;line-height:1.04;color:#1755bc;font-weight:400;letter-spacing:-.04em}
+.public-hero h1 strong{font-weight:700}
+.centered{padding-block:48px 65px}.centered>.eyebrow{display:none}.centered h2{font-size:29px}
+.feature-grid{max-width:900px;margin:auto}.feature{position:relative;font-size:13px}.feature h3{font-size:16px;font-weight:500}.feature p{font-size:12px}
+.feature .feature-icon{border-radius:50%;background:var(--blue);color:white;width:58px;height:58px;position:relative;z-index:1}
+.centered .feature:not(:last-child):after{content:'';position:absolute;left:57%;right:-45%;height:5px;background:#1755bc;top:42px}
+.blue-band{padding:42px 0}.blue-band .feature-grid div{border:1px solid #6684b0;border-radius:6px;padding:22px;flex-direction:column;min-height:150px;font-size:24px}.blue-band svg{width:42px;height:42px}
+@media(max-width:760px){.public-hero{background-position:65% center}.public-hero .hero-grid{grid-template-columns:1fr;min-height:440px}.public-hero .hero-grid>div{background:#ffffffdc;padding:20px;max-width:390px}.centered .feature:not(:last-child):after{display:none}}
+@media(max-width:490px){.feature-grid{gap:18px}.blue-band .feature-grid{grid-template-columns:1fr}.public-hero .hero-grid{padding-block:20px}}

@@ -1,0 +1,102 @@
+[
+  {
+    "screen": "home-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "home-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "login-paciente-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "painel-paciente-vazio-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "painel-paciente-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "menu-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "historico-vazio-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "profissionais-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "profissionais-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "confirmacao-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "confirmacao-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "login-profissional-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "area-profissional-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "area-profissional-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "consulta-confirmada-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "consulta-cancelada-mobile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "painel-paciente-com-consulta-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "menu-conta-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "privacidade-desktop",
+    "width": 1800,
+    "violations": []
+  },
+  {
+    "screen": "historico-paginado-desktop",
+    "width": 1800,
+    "violations": []
+  }
+]

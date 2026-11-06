@@ -1,0 +1,7 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> conectasus@1.0.0 seed
+> node --env-file-if-exists=.env db/seed.js
+
+.env not found. Continuing without it.
+Estrutura, catálogo e agenda fictícia prontos.

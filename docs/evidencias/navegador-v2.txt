@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> conectasus@1.0.0 test:browser
+> node --env-file-if-exists=.env scripts/browser-check.js
+
+.env not found. Continuing without it.
+Chromium 131.0.6778.204
+home-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+home-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+login-paciente-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+painel-paciente-vazio-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+painel-paciente-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+menu-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+historico-vazio-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+profissionais-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+profissionais-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+confirmacao-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+confirmacao-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+login-profissional-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+area-profissional-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+area-profissional-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+consulta-confirmada-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+consulta-cancelada-mobile — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+painel-paciente-com-consulta-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+menu-conta-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+privacidade-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+historico-paginado-desktop — axe: 0 violações; imagens carregadas; sem rolagem horizontal
+Fluxos completos aprovados; os recursos PNG originais e demais imagens locais carregaram sem erro. Nenhum erro JavaScript de página.

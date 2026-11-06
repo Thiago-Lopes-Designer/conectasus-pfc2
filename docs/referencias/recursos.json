@@ -1,0 +1,37 @@
+[
+  {
+    "original": "image(20261105-184558).png",
+    "arquivo": "public/figma/originais/login-govbr.png",
+    "sha256": "1bb807593bda39f7305fcb35e7ca9fc4121754fc77a5ed3102fd4738ab9e7d02"
+  },
+  {
+    "original": "image(20261105-184614).png",
+    "arquivo": "public/figma/originais/banner-ze-gotinha.png",
+    "sha256": "8f990a15daeb97c468272f1ec37ca6fa4e17f4eda45a3e0de5a2ca990e08f5ad"
+  },
+  {
+    "original": "image(20261105-184620).png",
+    "arquivo": "public/figma/originais/banner-vacinacao.png",
+    "sha256": "730006ff4f2f2c5473426af976cc719b175a48bb016af5a7c26529f448cd6e91"
+  },
+  {
+    "original": "image(20261105-184704).png",
+    "arquivo": "public/figma/originais/painel-paciente.png",
+    "sha256": "2c628508f7db3109d16bfc057cab563235601a945a4229d87498d9cf797ce025"
+  },
+  {
+    "original": "image(20261105-185812).png",
+    "arquivo": "public/figma/originais/profissional.png",
+    "sha256": "29f45b13209335f52f3805bbfcdde3b70d0cb68cd51d0481d6d293269d9a86a8"
+  },
+  {
+    "original": "image(20261105-190133).png",
+    "arquivo": "public/figma/originais/historico-vazio.png",
+    "sha256": "68c7e49f86ba19ded2943a6d86dc0310df69ac5c5c7e730ff612dac52e97a7a2"
+  },
+  {
+    "original": "image(20261105-190626).png",
+    "arquivo": "public/figma/originais/mapa-maraba.png",
+    "sha256": "c55c78861abf94ed8bd8589d8c336956f31f5628962fcabf82b4a48ba55161d6"
+  }
+]
